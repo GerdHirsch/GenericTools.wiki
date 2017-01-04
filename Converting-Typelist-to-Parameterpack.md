@@ -4,8 +4,10 @@ To be able to use these tools for parameter packs, the packs should be convertib
 Loki::Typelist. This is done by `LT2PP<typelist>`
 
     using typelistABC = MakeTypelist<A, B, C>;
-    using packABC_2 = TL2PP<typelistABC>; // Typelist to Parameterpack
+    using packABC = TL2PP<typelistABC>; // Typelist to Parameterpack
 With this in place, all type-functions of Loki for Typelist can be used:
+
+    using packCBA = Reverse<packABC>;
 
     template<class ...Pack>
     struct Reverse_{
