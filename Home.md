@@ -2,6 +2,7 @@
 ##Parameterpack
 Parameterpacks cannot easily stored via a typedef or a using declaration like any other type.
 To enable storing parameterpacks a template without definition is used:
+
     template<class ...pack>
     Parameterpack;
 
