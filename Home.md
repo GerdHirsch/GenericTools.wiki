@@ -6,6 +6,7 @@ To enable storing parameterpacks a template without definition is used:
     template<class ...pack>
     Parameterpack;
 
+    class A; class B; class C;
     using pack = Parameterpack<A, B, C>;
 
     template<class ...pack>
