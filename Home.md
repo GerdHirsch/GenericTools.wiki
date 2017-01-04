@@ -19,6 +19,13 @@ template for that:
     template<class ...pack>
     class Widget<Parameterpack<pack...> 
     : Widget<pack...>{}; // delegation by inheritance
+
+    //usage:
+    Widget<A, B, C> w1;
+    Widget<pack> w2(w1); // Copy Ctor
+
+    w1 = w2; // compatible for assignment
+
 A template must support the Parameterpack<...> parameter via a specialization. 
 The standard implementation for this specialization is "delegation by inheritance".
 
