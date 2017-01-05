@@ -20,7 +20,7 @@ Implementation of the type-function `Reverse<..>` is:
         using type = TList2TPack<reverseList>;
     };
     template<class ...Pack>
-    struct ReverseImpl<Parameterpack<Pack...>> : Reverse_<Pack...>{};
+    struct ReverseImpl<Typepack<Pack...>> : Reverse_<Pack...>{};
 
     // Reverse<..> is the interface to the type-function
     template<class ...pack>
