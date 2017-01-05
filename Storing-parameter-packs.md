@@ -1,5 +1,5 @@
 Parameterpacks `<class ...pack>`cannot easily stored via a typedef or a using declaration like any type.
-To enable storing, manipulating and passing parameterpacks a template without definition is used just to specialize another template for that ([see also 2.)](http://en.cppreference.com/w/cpp/language/parameter_pack)):
+To enable storing, manipulating and passing parameterpacks a template without definition is used just to specialize another template for that ( [see also 2) ](http://en.cppreference.com/w/cpp/language/parameter_pack)):
 
     template<class ...> struct Typepack;
 
