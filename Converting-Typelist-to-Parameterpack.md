@@ -22,6 +22,7 @@ Implementation of the type-function `Reverse<..>` is:
     template<class ...Pack>
     struct ReverseImpl<Parameterpack<Pack...>> : Reverse_<Pack...>{};
 
+    // Reverse<..> is the interface to the type-function
     template<class ...pack>
     using Reverse = typename ReverseImpl<pack...>::type;`
 Note: `Reverse<..>` is not specialized for `Typepack<..>` but can be used with!
