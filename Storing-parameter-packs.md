@@ -3,19 +3,19 @@ To enable storing, manipulating and passing parameterpacks a template without de
 template for that:
 
     template<class ...>
-    Parameterpack;
+    Typepack;
 
     class A; class B; class C;
     // storing the pack
-    using pack = Parameterpack<A, B, C>;
+    using pack = Typepack<A, B, C>;
 
     // primary template with parameter ...pack
     template<class ...pack>
     class Widget{ /* definition*/ };
 
-    // Specialization for Parameterpack<...>
+    // Specialization for Typepack<...>
     template<class ...pack>
-    class Widget<Parameterpack<pack...> 
+    class Widget<Typepack<pack...> 
     : Widget<pack...>{}; // delegation by inheritance
 
     //usage:
@@ -24,7 +24,7 @@ template for that:
 
     w1 = w2; // compatible for assignment
 
-A template must support the Parameterpack<...> parameter via a specialization. 
+A template must support the Typepack<...> parameter via a specialization. 
 The standard implementation for this specialization is "delegation by inheritance".
 
 In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/DemoTypelist2ParameterPackConversion)
