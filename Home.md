@@ -30,6 +30,6 @@ A template must support the Parameterpack<...> parameter via a specialization.
 The standard implementation for this specialization is "delegation by inheritance".
 
 In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/DemoTypelist2ParameterPackConversion)
-is an usage example.
+is an complete example.
 
 [next](https://github.com/GerdHirsch/GenericTools/wiki/Converting-Typelist-to-Parameterpack)
