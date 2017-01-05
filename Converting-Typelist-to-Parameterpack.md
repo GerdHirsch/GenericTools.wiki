@@ -27,4 +27,5 @@ Implementation of the type-function `Reverse<..>` is:
     using Reverse = typename ReverseImpl<pack...>::type;`
 Note: `Reverse<..>` is not specialized for `Typepack<..>` but can be used with!
 The outcome of the call `Reverse<packABC>` above is a parameter pack with one argument: `packABC`
+of type `Typepack<A, B, C>`
 and this is delegated to `ReverseImpl<..>` which is specialized for that kind of type.
