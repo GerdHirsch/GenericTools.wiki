@@ -9,17 +9,18 @@ Loki::Typelist. This is done by
 With this in place, all type-functions of Loki for Typelist can be used:
 
     using packCBA = Reverse<packABC>;
+    using packCBA_2 = Reverse<A, B, C>;
 
-Implementation of `Reverse<..>` is:
+Implementation of the type-function `Reverse<..>` is:
 
     template<class ...Pack>
-    struct Reverse_{
+    struct ReverseImpl{
         using typelist = MakeTypelist<Pack...>;
         using reverseList = typename Loki::TL::Reverse<typelist>::Result;
         using type = TList2TPack<reverseList>;
     };
     template<class ...Pack>
-    struct Reverse_<Parameterpack<Pack...>> : Reverse_<Pack...>{};
+    struct ReverseImpl<Parameterpack<Pack...>> : Reverse_<Pack...>{};
 
     template<class ...pack>
-    using Reverse = typename Reverse_<pack...>::type;`
+    using Reverse = typename ReverseImpl<pack...>::type;`
