@@ -3,7 +3,7 @@ To enable storing, manipulating and passing parameterpacks a template without de
 
     template<class ...> struct Typepack;
 
-   // primary template with parameter ...pack
+    // primary template with parameter ...pack
     template<class ...pack>
     class Widget{ /* definition*/ };
 
