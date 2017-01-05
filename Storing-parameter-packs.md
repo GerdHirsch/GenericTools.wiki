@@ -3,11 +3,7 @@ To enable storing, manipulating and passing parameterpacks a template without de
 
     template<class ...> struct Typepack;
 
-    class A; class B; class C;
-    // storing the pack
-    using pack = Typepack<A, B, C>;
-
-    // primary template with parameter ...pack
+   // primary template with parameter ...pack
     template<class ...pack>
     class Widget{ /* definition*/ };
 
@@ -17,6 +13,10 @@ To enable storing, manipulating and passing parameterpacks a template without de
     : Widget<pack...>{}; // delegation by inheritance
 
     //usage:
+    class A; class B; class C;
+    // storing the pack
+    using pack = Typepack<A, B, C>;
+
     Widget<A, B, C> w1;
     Widget<pack> w2(w1); // Copy Ctor
 
