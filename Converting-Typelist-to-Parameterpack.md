@@ -11,7 +11,7 @@ With this in place, all type-functions of Loki for Typelist can be used:
     using packCBA = Reverse<packABC>;
     using packCBA_2 = Reverse<A, B, C>;
 
-Implementation of the type-function `Reverse<..>` is:
+The implementation of the type-function `Reverse<..>` is:
 
     template<class ...Pack>
     struct ReverseImpl{
