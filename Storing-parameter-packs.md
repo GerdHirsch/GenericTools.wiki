@@ -19,12 +19,14 @@ To enable storing, manipulating and passing parameterpacks a template without de
 
     Widget<A, B, C> w1;
     Widget<pack> w2(w1); // Copy Ctor
-    //error: no matching function for call to 'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
+    //error: no matching function for call to 
+    //'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
     Widget<A, B, C> w1a(w2); // Error
 
     w1 = w2; // compatible for assignment but not vice versa
     
-    //error: no matching function for call to 'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
+    //error: no matching function for call to 
+    //'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
     w2 = w1; // Error
 
 A template must support the Typepack<...> parameter via a specialization. 
