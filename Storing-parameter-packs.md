@@ -2,7 +2,7 @@ Parameterpacks `<class ...pack>`cannot easily stored via a typedef or a using de
 To enable storing, manipulating and passing parameterpacks a template without definition is used just to specialize another
 template for that:
 
-    template<class ...pack>
+    template<class ...>
     Parameterpack;
 
     class A; class B; class C;
