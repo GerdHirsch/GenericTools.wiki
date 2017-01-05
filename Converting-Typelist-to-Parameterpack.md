@@ -1,6 +1,6 @@
-With Loki::Typelist there are many tools available to manipulate lists of types i.e. Revert<..>.
+With Loki::Typelist there are many tools available to manipulate lists of types i.e. `Revert<..>`.
 To be able to use these tools for parameter packs, the packs should be convertible from and to
-Loki::Typelist. This is done by 
+`Loki::Typelist`. This is done by 
 [`TList2TPack<typelist>`](https://github.com/GerdHirsch/GenericTools/blob/master/include/GenericTools/Typelist2Parameterpack.h)
 := Typelist to Typepack.
 
