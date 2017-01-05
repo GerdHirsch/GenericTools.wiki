@@ -13,7 +13,7 @@ To enable storing, manipulating and passing parameterpacks a template without de
 
     // Specialization for Typepack<...>
     template<class ...pack>
-    class Widget<Typepack<pack...> 
+    class Widget<Typepack<pack...>> 
     : Widget<pack...>{}; // delegation by inheritance
 
     //usage:
