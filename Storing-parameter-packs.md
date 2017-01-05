@@ -1,5 +1,5 @@
 Parameterpacks `<class ...pack>`cannot easily stored via a typedef or a using declaration like any type.
-To enable storing parameterpacks a template without definition is used just to specialize another
+To enable storing, manipulating and passing parameterpacks a template without definition is used just to specialize another
 template for that:
 
     template<class ...pack>
