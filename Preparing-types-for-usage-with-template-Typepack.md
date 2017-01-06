@@ -48,4 +48,4 @@ With a specialization of the original template like
 the types created with `class ...pack` and `Typepack<..>` are incompatible.
 
 In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/Demos/DemoTemplateInterface)
-there are complete examples.
+is a complete example.
