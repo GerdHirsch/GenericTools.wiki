@@ -36,7 +36,7 @@ with Widget as the name of your abstraction.
     w1 = w2;
 
 
-Note: `Widget <..>` is not specialized for `Typepack<..>` but can be used with!
+Note: `Widget <..>` is not specialized for `Typepack<..>` but can be used with it!
 The outcome of the call `Widget<pack>` above is a parameter pack with one argument: `pack`
 of type `Typepack<A, B, C>`
 and this is delegated to `CreateWidget<..>` which is specialized for that kind of type.
