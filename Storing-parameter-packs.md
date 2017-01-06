@@ -12,6 +12,11 @@ To enable storing, manipulating and passing parameterpacks the template `Typepac
     class Widget<Typepack<pack...>> 
     : Widget<pack...>{}; // delegation by inheritance
 
+A template must support the Typepack<...> parameter via a specialization. 
+The standard implementation for this specialization is "delegation by inheritance".
+Because the specialization inherits from it's primary template, it is assignment compatible 
+but not vice versa. 
+
     //usage:
     class A; class B; class C;
     // storing the pack
@@ -29,10 +34,7 @@ To enable storing, manipulating and passing parameterpacks the template `Typepac
     // (operand types are 'Widget<Typepack<A, B, C> >' and 'Widget<A, B, C>')
     //	w2 = w1;
 
-A template must support the Typepack<...> parameter via a specialization. 
-The standard implementation for this specialization is "delegation by inheritance".
-Because the specialization inherits from it's primary template, it is assignment compatible 
-but not vice versa. 
+
 How to avoid this incompatibility is described in [Preparing Types for usage with template Typepack](https://github.com/GerdHirsch/GenericTools/wiki/Preparing-types-for-usage-with-template-Typepack).
 For type-functions like 
 [`Reverse<..>`](https://github.com/GerdHirsch/GenericTools/wiki/Converting-Typelist-to-Parameterpack)
