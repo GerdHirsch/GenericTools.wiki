@@ -27,9 +27,13 @@ The implementation of the type-function `Reverse<..>` is:
     // Reverse<..> is the interface to the type-function
     template<class ...pack>
     using Reverse = typename ReverseImpl<pack...>::type;`
+
 Note: `Reverse<..>` is not specialized for `Typepack<..>` but can be used with!
 The outcome of the call `Reverse<packABC>` above is a parameter pack with one argument: `packABC`
 of type `Typepack<A, B, C>`
 and this is delegated to `ReverseImpl<..>` which is specialized for that kind of type.
 Because `ReverseImpl<..>` is a type-function, the created type is always a `Typepack<..>`
 nevertheless the argument was a parameter `...pack` or a `Typepack<..>`.
+
+In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/DemoTypelist2ParameterPackConversion)
+is an complete example.
