@@ -39,3 +39,5 @@ of type `Typepack<A, B, C>`
 and this is delegated to `CreateWidget<..>` which is specialized for that kind of type.
 Because `CreateWidget<..>` is a type-function, the created type is always a `Widget<..>`
 nevertheless the argument was a parameter `class ...pack` or a `Typepack<..>`.
+The specialization of `CreateWidget<Typepack<pack...>>` inherits the member type 
+definition `using type =` from its baseclass, the primary template `CreateWidget`!
