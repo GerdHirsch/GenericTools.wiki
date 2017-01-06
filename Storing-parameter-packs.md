@@ -17,7 +17,11 @@ The standard implementation for this specialization is "delegation by inheritanc
 Because the specialization inherits from it's primary template, it is assignment compatible 
 but not vice versa. 
 
-    //usage:
+     //usage:
+    class A; class B; class C;
+    // storing the pack
+    using pack = Typepack<A, B, C>;
+
     class A; class B; class C;
     // storing the pack
     using pack = Typepack<A, B, C>;
