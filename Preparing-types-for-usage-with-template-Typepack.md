@@ -1,10 +1,10 @@
 ##An Idiom 
 To enable the seamlessly use of `Typelist<..>` for a specific varidic template, 
 the usage of the template can be encapsulated with an interface 
-which calls a type-function that converts `Typelist<..>` into a `<class ...pack>` and delivers the 
+which calls a _type-function_ that converts `Typelist<..>` into a `<class ...pack>` and delivers the 
 created type.
 
-The interface should be named like the original template was: `Widget`, the type-function that creates
+The interface should be named like the original template was: `Widget`, the _type-function_ that creates
 the type should be named `CreateWidget<..>` and the implementation should be named `WidgetImpl`.
 
 
@@ -37,7 +37,7 @@ Note: `Widget <..>` is not specialized for `Typepack<..>` but can be used with!
 The outcome of the call `Widget<pack>` above is a parameter pack with one argument: `pack`
 of type `Typepack<A, B, C>`
 and this is delegated to `CreateWidget<..>` which is specialized for that kind of type.
-Because `CreateWidget<..>` is a type-function, the created type is always a `Widget<..>`
+Because `CreateWidget<..>` is a _type-function_, the created type is always a `Widget<..>`
 no matter whether
 the argument was a parameter `class ...pack` or a `Typepack<..>`.
 The specialization of `CreateWidget<Typepack<pack...>>` inherits the member type 
