@@ -5,7 +5,8 @@ which calls a _type-function_ that converts `Typelist<..>` into a `<class ...pac
 created type.
 
 The interface should be named like the original template was: `Widget`, the _type-function_ that creates
-the type should be named `CreateWidget<..>` and the implementation should be named `WidgetImpl`.
+the type should be named `CreateWidget<..>` and the implementation should be named `WidgetImpl`,
+with Widget as the name of your abstraction.
 
 
     template<class ...pack>
