@@ -18,17 +18,16 @@ To enable storing, manipulating and passing parameterpacks the template `Typepac
     using pack = Typepack<A, B, C>;
 
     Widget<A, B, C> w1;
-    Widget<pack> w2(w1); // Copy Ctor
+    // error: no matching function for call to
+    // 'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
+    //	Widget<pack> w2a(w1);
+    Widget<pack> w2;
+    Widget<A, B, C> w1a(w2);
 
-    //error: no matching function for call to 
-    //'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
-    Widget<A, B, C> w1a(w2); // Error
-
-    w1 = w2; // compatible for assignment but not vice versa
-    
-    //error: no matching function for call to 
-    //'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
-    w2 = w1; // Error
+    w1 = w2;
+    // error: no match for 'operator='
+    // (operand types are 'Widget<Typepack<A, B, C> >' and 'Widget<A, B, C>')
+    //	w2 = w1;
 
 A template must support the Typepack<...> parameter via a specialization. 
 The standard implementation for this specialization is "delegation by inheritance".
