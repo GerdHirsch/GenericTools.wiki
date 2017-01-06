@@ -8,10 +8,11 @@ The interface should be named like the original template was: `Widget`, the _typ
 the type should be named `CreateWidget<..>` and the implementation should be named `WidgetImpl`,
 with Widget as the name of your abstraction.
 
-
+    // the implementation of the abstraction
     template<class ...pack>
     class WidgetImpl{ /* definition */};
 
+    // type-function to create the implementation
     template<class ...pack>
     struct CreateWidget{
         using type = WidgetImpl<pack...>;
@@ -20,6 +21,7 @@ with Widget as the name of your abstraction.
     template<class ...pack> // delegation by inheritance
     struct CreateWidget<Typepack<pack...>> : CreateWidget<pack...>{};
 
+    // interface for the abstraction
     template<class ...pack>
     using Widget = typename CreateWidget<pack...>::type;
 
