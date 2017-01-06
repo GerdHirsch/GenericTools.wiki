@@ -23,10 +23,6 @@ or "invariant".
     // storing the pack
     using pack = Typepack<A, B, C>;
 
-    class A; class B; class C;
-    // storing the pack
-    using pack = Typepack<A, B, C>;
-
     Widget<A, B, C> w1;
     // error: no matching function for call to
     // 'Widget<Typepack<A, B, C> >::Widget(Widget<A, B, C>&)'
