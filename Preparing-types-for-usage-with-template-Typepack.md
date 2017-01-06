@@ -1,10 +1,10 @@
 ##An Idiom 
-To enable the seamlessly use of `Typelist<..>` for a specific varidic template, 
+To enable the seamlessly use of `Typepack<..>` for a specific varidic template, 
 the usage of the template can be encapsulated with an interface 
 which calls a _type-function_ that converts `Typelist<..>` into a `<class ...pack>` and delivers the 
 created type.
 
-The interface should be named like the original template was: `Widget`, the _type-function_ that creates
+The interface should be named like the original template was named: `Widget`, the _type-function_ that creates
 the type should be named `CreateWidget<..>` and the implementation should be named `WidgetImpl`,
 with Widget as the name of your abstraction.
 
