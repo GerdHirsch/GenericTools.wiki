@@ -34,7 +34,7 @@ A template must support the Typepack<...> parameter via a specialization.
 The standard implementation for this specialization is "delegation by inheritance".
 Because the specialization inherits from it's primary template, it is assignment compatible 
 but not vice versa. 
-How to avoid this incompatibility is described in [Todo]().
+How to avoid this incompatibility is described in [Preparing Types for usage with template Typepack](https://github.com/GerdHirsch/GenericTools/wiki/Preparing-types-for-usage-with-template-Typepack).
 For type-functions like 
 [`Reverse<..>`](https://github.com/GerdHirsch/GenericTools/wiki/Converting-Typelist-to-Parameterpack)
 the incompatibility doesn't matter.
