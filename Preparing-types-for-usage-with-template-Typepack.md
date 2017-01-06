@@ -23,7 +23,7 @@ the type should be named `CreateWidget<..>` and the implementation should be nam
     using Widget = typename CreateWidget<pack...>::type;
 
     // usage:
-    usage pack = Typepack<A, B, C>;
+    using pack = Typepack<A, B, C>;
     Widget<pack> w1;
     Widget<A, B, C> w2(w1);
     Widget<pack> w11(w2);
