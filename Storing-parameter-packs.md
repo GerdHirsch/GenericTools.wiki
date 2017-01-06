@@ -41,7 +41,7 @@ or "invariant".
 
 
 How to avoid this incompatibility is described in [Preparing Types for usage with template Typepack](https://github.com/GerdHirsch/GenericTools/wiki/Preparing-types-for-usage-with-template-Typepack).
-For type-functions like 
+For _type-functions_ like 
 [`Reverse<..>`](https://github.com/GerdHirsch/GenericTools/wiki/Converting-Typelist-to-Parameterpack)
 the incompatibility doesn't matter.
 
