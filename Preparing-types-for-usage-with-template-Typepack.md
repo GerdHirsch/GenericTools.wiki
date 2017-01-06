@@ -3,10 +3,34 @@ the usage of the template can be encapsulated with an interface which calls a
 type-function that converts `Typelist<..>` into a `<class ...pack>` and delivers the 
 created type.
 
+    template<class ...pack>
+    class WidgetImpl{ /* definition */};
 
-Note: `Reverse<..>` is not specialized for `Typepack<..>` but can be used with!
-The outcome of the call `Reverse<packABC>` above is a parameter pack with one argument: `packABC`
+    template<class ...pack>
+    struct CreateWidget{
+        using type = WidgetImpl<pack...>;
+    };
+
+    template<class ...pack> // delegation by inheritance
+    struct CreateWidget<Typepack<pack...>> : CreateWidget<pack...>{};
+
+    template<class ...pack>
+    using Widget = typename CreateWidget<pack...>::type;
+
+    // usage:
+    usage pack = Typepack<A, B, C>;
+    Widget<pack> w1;
+    Widget<A, B, C> w2(w1);
+    Widget<pack> w11(w2);
+
+    w11 = w1;
+    w2 = w11;
+    w1 = w2;
+
+
+Note: `Widget <..>` is not specialized for `Typepack<..>` but can be used with!
+The outcome of the call `Widget<pack>` above is a parameter pack with one argument: `pack`
 of type `Typepack<A, B, C>`
-and this is delegated to `ReverseImpl<..>` which is specialized for that kind of type.
-Because `ReverseImpl<..>` is a type-function, the created type is always a `Typepack<..>`
-nevertheless the argument was a parameter `...pack` or a `Typepack<..>`.
+and this is delegated to `CreateWidget<..>` which is specialized for that kind of type.
+Because `CreateWidget<..>` is a type-function, the created type is always a `Widget<..>`
+nevertheless the argument was a parameter `class ...pack` or a `Typepack<..>`.
