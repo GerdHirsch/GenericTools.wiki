@@ -39,7 +39,4 @@ For type-functions like
 [`Reverse<..>`](https://github.com/GerdHirsch/GenericTools/wiki/Converting-Typelist-to-Parameterpack)
 the incompatibility doesn't matter.
 
-In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/DemoTypelist2ParameterPackConversion)
-is an complete example.
-
 [next](https://github.com/GerdHirsch/GenericTools/wiki/Converting-Typelist-to-Parameterpack)
