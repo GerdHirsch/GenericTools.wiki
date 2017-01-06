@@ -35,5 +35,5 @@ and this is delegated to `ReverseImpl<..>` which is specialized for that kind of
 Because `ReverseImpl<..>` is a type-function, the created type is always a `Typepack<..>`
 nevertheless the argument was a parameter `...pack` or a `Typepack<..>`.
 
-In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/DemoTypelist2ParameterPackConversion)
-is an complete example.
+In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/Demos)
+there are complete examples.
