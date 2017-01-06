@@ -45,7 +45,7 @@ definition `using type =` from its baseclass, the primary template `CreateWidget
 
 With a specialization of the original template like `Widget` in
 [Storing parameter packs](https://github.com/GerdHirsch/GenericTools/wiki/Storing-parameter-packs)
-the types created with `class ...pack` and `Typepack<..>` are incompatible.
+the types created with `Widget<A, B, C>` and `Widget<pack>` are incompatible.
 
 In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/Demos/DemoTemplateInterface)
 is a complete example.
