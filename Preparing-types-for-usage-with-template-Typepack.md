@@ -43,7 +43,7 @@ the argument was a parameter `class ...pack` or a `Typepack<..>`.
 The specialization of `CreateWidget<Typepack<pack...>>` inherits the member type 
 definition `using type =` from its baseclass, the primary template `CreateWidget`!
 
-With a specialization of the original template liken Widget in
+With a specialization of the original template like `Widget` in
 [Storing parameter packs](https://github.com/GerdHirsch/GenericTools/wiki/Storing-parameter-packs)
 the types created with `class ...pack` and `Typepack<..>` are incompatible.
 
