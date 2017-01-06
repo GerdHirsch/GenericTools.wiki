@@ -4,8 +4,8 @@ the usage of the template can be encapsulated with an interface
 which calls a type-function that converts `Typelist<..>` into a `<class ...pack>` and delivers the 
 created type.
 
-The interface should named like the original template was: `Widget`, the type-function that creates
-the type should named `CreateWidget<..>` and the implementation should named WidgetImpl.
+The interface should be named like the original template was: `Widget`, the type-function that creates
+the type should be named `CreateWidget<..>` and the implementation should be named WidgetImpl.
 
 
     template<class ...pack>
