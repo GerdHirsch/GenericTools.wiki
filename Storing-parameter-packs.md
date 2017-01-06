@@ -15,7 +15,8 @@ To enable storing, manipulating and passing parameterpacks the template `Typepac
 A template must support the Typepack<...> parameter via a specialization. 
 The standard implementation for this specialization is "delegation by inheritance".
 Because the specialization inherits from it's primary template, it is assignment compatible 
-but not vice versa. 
+but not vice versa. Without inheritance, the two types were completely independent from each other
+or "invariant".
 
      //usage:
     class A; class B; class C;
