@@ -54,6 +54,7 @@ which means it delegates the creation of `WidgetImpl` to its baseclass.
 
 With a specialization of the original template like `Widget` in
 [Storing parameter packs](https://github.com/GerdHirsch/GenericTools/wiki/Storing-parameter-packs)
+for `Typepack<..>`
 the types created with `Widget<A, B, C>` and `Widget<pack>` are incompatible.
 
 In [Demo](https://github.com/GerdHirsch/GenericTools/tree/master/Demos/DemoTemplateInterface)
