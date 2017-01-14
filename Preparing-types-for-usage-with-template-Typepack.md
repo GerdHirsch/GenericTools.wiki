@@ -44,7 +44,7 @@ Note: `Widget <..>` is not specialized for `Typepack<..>` but can be used with i
 The outcome of the call `Widget<pack>` above is a parameter pack with one argument: `pack`
 of type `Typepack<A, B, C>`
 and this is delegated to `CreateWidget<..>` which is specialized for that kind of type.
-Because `CreateWidget<..>` is a _type-function_, the created type is always a `Widget<..>`
+Because `CreateWidget<..>` is a _type-function_, the created type is always a `WidgetImpl<..>`
 no matter whether
 the argument was a parameter `class ...pack` or a `Typepack<..>`.
 The specialization of `CreateWidget<Typepack<pack...>>` inherits the member type 
