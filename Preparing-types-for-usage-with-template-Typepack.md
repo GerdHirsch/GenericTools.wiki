@@ -1,5 +1,7 @@
 ##An Idiom 
-To enable the seamlessly use of `Typepack<..>` for a specific varidic template, 
+To enable the seamlessly use of 
+[`Typepack<..>`](https://github.com/GerdHirsch/GenericTools/wiki/Storing-parameter-packs) 
+for a specific varidic template, 
 the usage of the template can be encapsulated with an interface 
 which calls a _type-function_ that converts `Typelist<..>` into a `<class ...pack>` and delivers the 
 created type.
