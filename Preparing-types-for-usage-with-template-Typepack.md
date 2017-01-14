@@ -15,12 +15,14 @@ with Widget as the name of your abstraction.
     class WidgetImpl{ /* definition */};
 
     // type-function to create the implementation
+    // primary 
     template<class ...pack>
     struct CreateWidget{
         using type = WidgetImpl<pack...>;
     };
 
-    template<class ...pack> // delegation by inheritance
+    // specialization for Typepack<pack...>
+    template<class ...pack>               // delegation by inheritance
     struct CreateWidget<Typepack<pack...>> : CreateWidget<pack...>{};
 
     // interface for the abstraction
